@@ -7,3 +7,6 @@ if __name__ == "__main__":
     print("Startup class instance created:", startup)
 
 print("I was edited on github")
+
+def add (a, b):
+    return a + b

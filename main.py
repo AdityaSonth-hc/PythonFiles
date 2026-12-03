@@ -10,3 +10,6 @@ print("I was edited on github")
 
 def add (a, b):
     return a + b
+
+def subtract (a, b):
+    return a - b 
